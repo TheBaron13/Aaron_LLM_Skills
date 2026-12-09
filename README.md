@@ -13,7 +13,6 @@ format and discovery mechanism.
 | `pyrevit-existing-tools` | Check an installed pyRevit catalog before writing a script |
 | `reusable-revit-recipe` | Save a verified Revit workflow as a reusable skill |
 | `revit-api-lookup` | Verify Revit and pyRevit API names |
-| `restart-desktop-app` | Restart the Claude desktop app (or any Windows process) to reload MCP servers and config |
 | `scratchpad-maintenance` | Clean a configured scratchpad and log findings |
 | `space-schedule-by-level` | Create a level-filtered Revit MEP Space schedule |
 | `vault-search` | Search a configured Obsidian vault |
